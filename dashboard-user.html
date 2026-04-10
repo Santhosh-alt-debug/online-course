@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Dashboard — Stackly</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+<div class="dashboard-layout">
+
+  <!-- Mobile Sidebar Toggle -->
+  <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <a href="index.html" class="logo"><span class="logo-s">S</span><span class="logo-rest">tackly</span></a>
+    </div>
+    <nav class="sidebar-nav">
+      <span class="sidebar-label">Menu</span>
+      <button class="sidebar-item active"><i class="fas fa-th-large"></i> Dashboard</button>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-play-circle"></i> My Courses</button>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-compass"></i> Browse Courses</button>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-certificate"></i> Certificates</button>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-bookmark"></i> Saved</button>
+
+      <span class="sidebar-label" style="margin-top:12px;">Account</span>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-user"></i> My Profile</button>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-cog"></i> Settings</button>
+      <button class="sidebar-item" onclick="window.location.href='404.html'"><i class="fas fa-headset"></i> Support</button>
+    </nav>
+    <div class="sidebar-footer">
+      <button class="sidebar-item" style="color:#f87171;" onclick="window.location.href='index.html'">
+        <i class="fas fa-sign-out-alt" style="color:#f87171;"></i> Logout
+      </button>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <div class="dashboard-main">
+    <div class="dash-topbar">
+      <h1>Student Dashboard</h1>
+      <div class="topbar-right">
+        <button style="background:none;border:none;color:var(--text-muted);font-size:1.1rem;cursor:pointer;" onclick="window.location.href='404.html'"><i class="fas fa-bell"></i></button>
+        <div class="avatar" title="Student">S</div>
+      </div>
+    </div>
+
+    <div class="dash-content">
+      <!-- Welcome -->
+      <div class="dash-welcome">
+        <div>
+          <h2>Welcome back, Student!</h2>
+          <p>You have 2 courses in progress. Keep going — you are doing great!</p>
+        </div>
+        <button class="btn btn-primary" onclick="window.location.href='404.html'"><i class="fas fa-plus"></i> Enroll New Course</button>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-card">
+          <div class="stat-card-icon violet"><i class="fas fa-book-open"></i></div>
+          <div class="stat-card-num">5</div>
+          <div class="stat-card-label">Enrolled Courses</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon amber"><i class="fas fa-clock"></i></div>
+          <div class="stat-card-num">48h</div>
+          <div class="stat-card-label">Hours Learned</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon green"><i class="fas fa-certificate"></i></div>
+          <div class="stat-card-num">2</div>
+          <div class="stat-card-label">Certificates Earned</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-card-icon red"><i class="fas fa-fire"></i></div>
+          <div class="stat-card-num">12</div>
+          <div class="stat-card-label">Day Streak</div>
+        </div>
+      </div>
+
+      <!-- Content Grid -->
+      <div class="dash-grid">
+        <!-- Course Progress -->
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Course Progress</h3>
+            <button class="btn btn-outline btn-sm" onclick="window.location.href='404.html'">View All</button>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Full-Stack Web Development</span><span>72%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:72%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Python for Data Science</span><span>45%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:45%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>UI/UX Design Masterclass</span><span>90%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:90%; background:linear-gradient(90deg,var(--amber),var(--amber-light));"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Digital Marketing Pro</span><span>28%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:28%"></div></div>
+          </div>
+          <div class="progress-item">
+            <div class="progress-label"><span>Cybersecurity Fundamentals</span><span>10%</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width:10%"></div></div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="dash-card">
+          <div class="dash-card-header">
+            <h3>Recent Activity</h3>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot violet"></div>
+            <div class="activity-text">
+              <strong>Completed Module 8 — React Hooks</strong>
+              <span>Full-Stack Web Dev · 2 hours ago</span>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot amber"></div>
+            <div class="activity-text">
+              <strong>Started Python: NumPy Basics</strong>
+              <span>Data Science · Yesterday</span>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot green"></div>
+            <div class="activity-text">
+              <strong>Certificate Earned — UI/UX Intro</strong>
+              <span>Design Masterclass · 2 days ago</span>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot violet"></div>
+            <div class="activity-text">
+              <strong>Joined Live Q&A Session</strong>
+              <span>Web Dev Mentor · 3 days ago</span>
+            </div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot amber"></div>
+            <div class="activity-text">
+              <strong>Enrolled in Cybersecurity</strong>
+              <span>New Course · 4 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recommended Courses -->
+      <div class="dash-card" style="margin-top:24px;">
+        <div class="dash-card-header">
+          <h3>Recommended for You</h3>
+          <button class="btn btn-outline btn-sm" onclick="window.location.href='404.html'">Browse All</button>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(250px,1fr)); gap:16px; margin-top:8px;">
+          <div style="background:var(--bg-section); border:1px solid var(--border); border-radius:12px; overflow:hidden;">
+            <div style="height:120px;"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&fm=webp&q=80" alt="Course" /></div>
+            <div style="padding:14px;">
+              <span style="font-size:0.75rem; color:var(--violet-light); font-weight:700; text-transform:uppercase; letter-spacing:0.08em;">Business</span>
+              <p style="font-size:0.95rem; font-weight:600; color:var(--text-primary); margin:6px 0 10px;">Business Analytics & Strategy</p>
+              <button class="btn btn-primary btn-sm" onclick="window.location.href='404.html'">Enroll Now</button>
+            </div>
+          </div>
+          <div style="background:var(--bg-section); border:1px solid var(--border); border-radius:12px; overflow:hidden;">
+            <div style="height:120px;"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&fm=webp&q=80" alt="Course" /></div>
+            <div style="padding:14px;">
+              <span style="font-size:0.75rem; color:var(--violet-light); font-weight:700; text-transform:uppercase; letter-spacing:0.08em;">Marketing</span>
+              <p style="font-size:0.95rem; font-weight:600; color:var(--text-primary); margin:6px 0 10px;">Digital Marketing Pro</p>
+              <button class="btn btn-primary btn-sm" onclick="window.location.href='404.html'">Enroll Now</button>
+            </div>
+          </div>
+          <div style="background:var(--bg-section); border:1px solid var(--border); border-radius:12px; overflow:hidden;">
+            <div style="height:120px;"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400&fm=webp&q=80" alt="Course" /></div>
+            <div style="padding:14px;">
+              <span style="font-size:0.75rem; color:var(--violet-light); font-weight:700; text-transform:uppercase; letter-spacing:0.08em;">Security</span>
+              <p style="font-size:0.95rem; font-weight:600; color:var(--text-primary); margin:6px 0 10px;">Cybersecurity Fundamentals</p>
+              <button class="btn btn-primary btn-sm" onclick="window.location.href='404.html'">Enroll Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+// Sidebar mobile toggle
+const sidebarToggle = document.getElementById('sidebar-toggle');
+const sidebar = document.getElementById('sidebar');
+sidebarToggle.addEventListener('click', () => {
+  sidebar.classList.toggle('open');
+});
+document.addEventListener('click', (e) => {
+  if (!sidebar.contains(e.target) && !sidebarToggle.contains(e.target)) {
+    sidebar.classList.remove('open');
+  }
+});
+</script>
+</body>
+</html>

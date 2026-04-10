@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stackly — Online Courses</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+<!-- SPLASH SCREEN -->
+<div id="splash">
+  <div class="splash-inner">
+    <div class="splash-logo">
+      <span class="logo-s">S</span><span class="logo-rest">tackly</span>
+    </div>
+    <p class="splash-tagline">Initializing Stackly<span class="dots"><span>.</span><span>.</span><span>.</span></span></p>
+    <div class="splash-bar"><div class="splash-fill"></div></div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo" id="logo-link">
+      <span class="logo-s">S</span><span class="logo-rest">tackly</span>
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home" class="nav-btn active" data-section="home">Home</a>
+      <a href="#courses" class="nav-btn" data-section="courses">Courses</a>
+      <a href="#about" class="nav-btn" data-section="about">About</a>
+      <a href="#instructors" class="nav-btn" data-section="instructors">Instructors</a>
+      <a href="#testimonials" class="nav-btn" data-section="testimonials">Testimonials</a>
+      <a href="#contact" class="nav-btn" data-section="contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a href="login.html" class="btn btn-outline">Login</a>
+      <a href="signup.html" class="btn btn-primary">Get Started</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#home" class="nav-btn" data-section="home">Home</a>
+  <a href="#courses" class="nav-btn" data-section="courses">Courses</a>
+  <a href="#about" class="nav-btn" data-section="about">About</a>
+  <a href="#instructors" class="nav-btn" data-section="instructors">Instructors</a>
+  <a href="#testimonials" class="nav-btn" data-section="testimonials">Testimonials</a>
+  <a href="#contact" class="nav-btn" data-section="contact">Contact</a>
+  <a href="login.html" class="btn btn-outline" style="margin-top:8px">Login</a>
+  <a href="signup.html" class="btn btn-primary">Get Started</a>
+</div>
+
+<main id="main-content">
+
+<!-- HOME SECTION -->
+<section id="home" class="section hero-section">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-overlay"></div>
+  <div class="container hero-content">
+    <div class="hero-text">
+      <span class="hero-badge">Premier Learning Platform</span>
+      <h1 class="hero-title">
+        Master Skills That<br/><span class="accent-text">Shape the Future</span>
+      </h1>
+      <p class="hero-desc">
+        Stackly delivers world-class online courses crafted by industry experts. 
+        Learn at your own pace, earn recognized certificates, and unlock your true potential 
+        with cutting-edge curriculum designed for the modern world.
+      </p>
+      <div class="hero-actions">
+        <a href="signup.html" class="btn btn-primary btn-lg">Start Learning Today</a>
+        <button class="btn btn-ghost btn-lg" onclick="goTo404()">Explore Catalog</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Students</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">200+</span><span class="stat-label">Courses</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Satisfaction</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-float card-1">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&fm=webp&q=80" alt="Online Learning" />
+        <div class="card-label">Live Sessions</div>
+      </div>
+      <div class="hero-card-float card-2">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&fm=webp&q=80" alt="Study" />
+        <div class="card-label">Expert Mentors</div>
+      </div>
+      <div class="floating-badge badge-top">
+        <i class="fas fa-star"></i> 4.9 Rating
+      </div>
+      <div class="floating-badge badge-bottom">
+        <i class="fas fa-certificate"></i> Certified
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll to explore</span>
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- COURSES SECTION -->
+<section id="courses" class="section courses-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Our Curriculum</span>
+      <h2 class="section-title">Explore Top <span class="accent-text">Courses</span></h2>
+      <p class="section-desc">Handcrafted learning paths built by professionals from top-tier companies. Each course is regularly updated to match industry demands.</p>
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-btn active" onclick="goTo404()">All</button>
+      <button class="filter-btn" onclick="goTo404()">Development</button>
+      <button class="filter-btn" onclick="goTo404()">Design</button>
+      <button class="filter-btn" onclick="goTo404()">Business</button>
+      <button class="filter-btn" onclick="goTo404()">Data Science</button>
+      <button class="filter-btn" onclick="goTo404()">Marketing</button>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=600&fm=webp&q=80" alt="Web Dev" />
+          <span class="course-badge">Bestseller</span>
+        </div>
+        <div class="course-body">
+          <span class="course-cat">Development</span>
+          <h3>Full-Stack Web Development</h3>
+          <p>Master HTML, CSS, JavaScript, React and Node.js from scratch to advanced level.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 42 hrs</span>
+            <span><i class="fas fa-users"></i> 8.2K students</span>
+            <span><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">Rs. 1,499</span>
+            <button class="btn btn-primary btn-sm" onclick="goTo404()">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="course-card featured">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&fm=webp&q=80" alt="Data Science" />
+          <span class="course-badge hot">Hot</span>
+        </div>
+        <div class="course-body">
+          <span class="course-cat">Data Science</span>
+          <h3>Python for Data Science & ML</h3>
+          <p>Dive into machine learning, pandas, NumPy and build real-world AI models.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 56 hrs</span>
+            <span><i class="fas fa-users"></i> 12K students</span>
+            <span><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">Rs. 1,999</span>
+            <button class="btn btn-primary btn-sm" onclick="goTo404()">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&fm=webp&q=80" alt="UI UX Design" />
+          <span class="course-badge">New</span>
+        </div>
+        <div class="course-body">
+          <span class="course-cat">Design</span>
+          <h3>UI/UX Design Masterclass</h3>
+          <p>Learn Figma, user research, wireframing and design systems used at top companies.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 38 hrs</span>
+            <span><i class="fas fa-users"></i> 5.6K students</span>
+            <span><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">Rs. 1,299</span>
+            <button class="btn btn-primary btn-sm" onclick="goTo404()">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&fm=webp&q=80" alt="Digital Marketing" />
+        </div>
+        <div class="course-body">
+          <span class="course-cat">Marketing</span>
+          <h3>Digital Marketing Pro</h3>
+          <p>SEO, social media, Google Ads, email campaigns — become a certified marketer.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 30 hrs</span>
+            <span><i class="fas fa-users"></i> 7.1K students</span>
+            <span><i class="fas fa-star"></i> 4.7</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">Rs. 999</span>
+            <button class="btn btn-primary btn-sm" onclick="goTo404()">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&fm=webp&q=80" alt="Business Analytics" />
+        </div>
+        <div class="course-body">
+          <span class="course-cat">Business</span>
+          <h3>Business Analytics & Strategy</h3>
+          <p>Analyze data, build dashboards and make data-driven decisions at scale.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 34 hrs</span>
+            <span><i class="fas fa-users"></i> 4.3K students</span>
+            <span><i class="fas fa-star"></i> 4.8</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">Rs. 1,199</span>
+            <button class="btn btn-primary btn-sm" onclick="goTo404()">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="course-card">
+        <div class="course-img">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&fm=webp&q=80" alt="Cybersecurity" />
+        </div>
+        <div class="course-body">
+          <span class="course-cat">Development</span>
+          <h3>Cybersecurity Fundamentals</h3>
+          <p>Ethical hacking, penetration testing, network security — career-ready training.</p>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 48 hrs</span>
+            <span><i class="fas fa-users"></i> 6.8K students</span>
+            <span><i class="fas fa-star"></i> 4.9</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">Rs. 1,799</span>
+            <button class="btn btn-primary btn-sm" onclick="goTo404()">Enroll Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="center-btn">
+      <button class="btn btn-outline btn-lg" onclick="goTo404()">View All Courses</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section about-section">
+  <div class="container about-grid">
+    <div class="about-visual">
+      <div class="about-img-wrap">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=700&fm=webp&q=80" alt="Team Learning" class="about-main-img" />
+        <div class="about-badge-card">
+          <i class="fas fa-award"></i>
+          <div>
+            <strong>Top Rated</strong>
+            <span>Platform 2024</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-secondary-img">
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&fm=webp&q=80" alt="Work Culture" />
+      </div>
+    </div>
+    <div class="about-content">
+      <span class="section-tag">Who We Are</span>
+      <h2 class="section-title">Learning Reimagined for the <span class="accent-text">Digital Age</span></h2>
+      <p class="about-desc">
+        Stackly was founded with one mission — to democratize world-class education. Based in Salem, Tamil Nadu, we are building the most comprehensive online learning ecosystem in India.
+      </p>
+      <p class="about-desc">
+        With expert-led video lessons, live interactive sessions, real-world projects, and industry certifications, Stackly empowers students and professionals to stay ahead of the curve.
+      </p>
+      <div class="about-features">
+        <div class="about-feature"><i class="fas fa-check-circle"></i><span>Lifetime access to all course materials</span></div>
+        <div class="about-feature"><i class="fas fa-check-circle"></i><span>Certificate of completion recognized by top employers</span></div>
+        <div class="about-feature"><i class="fas fa-check-circle"></i><span>Community forums and peer learning groups</span></div>
+        <div class="about-feature"><i class="fas fa-check-circle"></i><span>Dedicated mentor support every step of the way</span></div>
+      </div>
+      <button class="btn btn-primary btn-lg" onclick="goTo404()">Learn Our Story</button>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section why-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Why Stackly</span>
+      <h2 class="section-title">Everything You Need to <span class="accent-text">Succeed</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-video"></i></div>
+        <h3>HD Video Lessons</h3>
+        <p>Crystal-clear lessons recorded in professional studios with structured learning paths.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-certificate"></i></div>
+        <h3>Verified Certificates</h3>
+        <p>Earn industry-recognized certificates that boost your resume and career prospects.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-comments"></i></div>
+        <h3>Live Q&A Sessions</h3>
+        <p>Weekly live sessions with instructors to clear doubts and get real-time feedback.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-mobile-alt"></i></div>
+        <h3>Learn Anywhere</h3>
+        <p>Access your courses on desktop, tablet or mobile — anytime, anywhere you go.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-project-diagram"></i></div>
+        <h3>Real Projects</h3>
+        <p>Build a portfolio-ready project for every course that you can showcase to employers.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <h3>24/7 Support</h3>
+        <p>Our dedicated support team and community are always here to help you through.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTORS SECTION -->
+<section id="instructors" class="section instructors-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Meet the Experts</span>
+      <h2 class="section-title">Learn From <span class="accent-text">Industry Leaders</span></h2>
+      <p class="section-desc">Our instructors are working professionals with years of real-world experience at top companies.</p>
+    </div>
+    <div class="instructors-grid">
+      <div class="instructor-card">
+        <div class="instructor-img">
+          <img src="https://images.unsplash.com/photo-1537511446984-935f663eb1f4?w=300&fm=webp&q=80" alt="Instructor" />
+        </div>
+        <div class="instructor-info">
+          <h3>Arjun Nair</h3>
+          <span class="instructor-role">Full-Stack Engineer — Google</span>
+          <p>10+ years building scalable web apps. Taught 15,000+ students worldwide.</p>
+          <div class="instructor-meta">
+            <span><i class="fas fa-star"></i> 4.9</span>
+            <span><i class="fas fa-users"></i> 15K students</span>
+            <span><i class="fas fa-book"></i> 5 courses</span>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="goTo404()">View Profile</button>
+        </div>
+      </div>
+      <div class="instructor-card">
+        <div class="instructor-img">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&fm=webp&q=80" alt="Instructor" />
+        </div>
+        <div class="instructor-info">
+          <h3>Priya Krishnan</h3>
+          <span class="instructor-role">Data Scientist — Microsoft</span>
+          <p>ML specialist with expertise in Python, TensorFlow and production AI systems.</p>
+          <div class="instructor-meta">
+            <span><i class="fas fa-star"></i> 4.8</span>
+            <span><i class="fas fa-users"></i> 12K students</span>
+            <span><i class="fas fa-book"></i> 4 courses</span>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="goTo404()">View Profile</button>
+        </div>
+      </div>
+      <div class="instructor-card">
+        <div class="instructor-img">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=300&fm=webp&q=80" alt="Instructor" />
+        </div>
+        <div class="instructor-info">
+          <h3>Rahul Sharma</h3>
+          <span class="instructor-role">UX Lead — Adobe</span>
+          <p>Award-winning designer with a passion for teaching human-centered design.</p>
+          <div class="instructor-meta">
+            <span><i class="fas fa-star"></i> 4.9</span>
+            <span><i class="fas fa-users"></i> 9K students</span>
+            <span><i class="fas fa-book"></i> 3 courses</span>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="goTo404()">View Profile</button>
+        </div>
+      </div>
+      <div class="instructor-card">
+        <div class="instructor-img">
+          <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&fm=webp&q=80" alt="Instructor" />
+        </div>
+        <div class="instructor-info">
+          <h3>Meena Suresh</h3>
+          <span class="instructor-role">Marketing Director — Zomato</span>
+          <p>Growth hacker and brand strategist with 12 years of digital marketing expertise.</p>
+          <div class="instructor-meta">
+            <span><i class="fas fa-star"></i> 4.7</span>
+            <span><i class="fas fa-users"></i> 7K students</span>
+            <span><i class="fas fa-book"></i> 4 courses</span>
+          </div>
+          <button class="btn btn-outline btn-sm" onclick="goTo404()">View Profile</button>
+        </div>
+      </div>
+    </div>
+    <div class="center-btn">
+      <button class="btn btn-outline btn-lg" onclick="goTo404()">Meet All Instructors</button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section id="testimonials" class="section testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Student Reviews</span>
+      <h2 class="section-title">What Our <span class="accent-text">Students Say</span></h2>
+      <p class="section-desc">Real stories from real learners who transformed their careers with Stackly.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testi-text">"Stackly's web development course was a complete game changer. The projects were real, the content was deep, and I landed a job within 3 months of completing the course."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&fm=webp&q=80" alt="Student" />
+          <div>
+            <strong>Karthik Rajan</strong>
+            <span>Junior Developer, Chennai</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card featured-testi">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testi-text">"I had zero knowledge of data science before Stackly. Within 6 months, I completed three courses and transitioned from a sales role to a data analyst position. The instructors are brilliant."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&fm=webp&q=80" alt="Student" />
+          <div>
+            <strong>Divya Lakshmi</strong>
+            <span>Data Analyst, Bangalore</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+        <p class="testi-text">"The UI/UX masterclass was incredibly thorough. Real-world projects, design critiques, and live feedback sessions. I now design for a startup in Coimbatore and credit Stackly for it all."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&fm=webp&q=80" alt="Student" />
+          <div>
+            <strong>Vikram Anand</strong>
+            <span>UI Designer, Coimbatore</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="center-btn">
+      <button class="btn btn-outline btn-lg" onclick="goTo404()">Read More Reviews</button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="section cta-section">
+  <div class="container">
+    <div class="cta-box">
+      <div class="cta-text">
+        <h2>Ready to Start Your Learning Journey?</h2>
+        <p>Join 50,000+ students already learning with Stackly. Your first course is on us.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="signup.html" class="btn btn-primary btn-lg">Join for Free</a>
+        <button class="btn btn-ghost btn-lg" onclick="goTo404()">Browse Courses</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Get in Touch</span>
+      <h2 class="section-title">We Are Here to <span class="accent-text">Help You</span></h2>
+      <p class="section-desc">Have a question? Drop us a message and our team will get back to you shortly.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <strong>Our Office</strong>
+            <p>Chinna Thirupathi, Salem,<br/>Tamil Nadu, India</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <strong>Email Us</strong>
+            <p>hello@stackly.in</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <strong>Call Us</strong>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <strong>Working Hours</strong>
+            <p>Mon – Sat, 9 AM – 6 PM IST</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="How can we help?" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Your message here..."></textarea>
+        </div>
+        <button class="btn btn-primary btn-lg full-width" onclick="goTo404()">Send Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo footer-logo" id="footer-logo-link">
+        <span class="logo-s">S</span><span class="logo-rest">tackly</span>
+      </a>
+      <p class="footer-tagline">Empowering learners across India with world-class education, one course at a time.</p>
+      <p class="footer-address"><i class="fas fa-map-marker-alt"></i> Chinna Thirupathi, Salem, Tamil Nadu, India</p>
+      <div class="social-icons">
+        <a href="#" onclick="goTo404(); return false;" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" onclick="goTo404(); return false;" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        <a href="#" onclick="goTo404(); return false;" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" onclick="goTo404(); return false;" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" onclick="goTo404(); return false;" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Instructors</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Categories</h4>
+      <ul>
+        <li><a href="#">Web Development</a></li>
+        <li><a href="#">Data Science</a></li>
+        <li><a href="#">UI/UX Design</a></li>
+        <li><a href="#">Digital Marketing</a></li>
+        <li><a href="#">Cybersecurity</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Refund Policy</a></li>
+        <li><a href="#">Community Forum</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Stackly. All rights reserved. Built with passion in Salem, Tamil Nadu.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
